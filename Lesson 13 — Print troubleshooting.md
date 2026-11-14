@@ -7,10 +7,10 @@
 1. Open Lesson 13 from the student repo.
 2. Match a failed or weak print to a cause: first layer, orientation, supports, thin walls, scale, or filament.
 3. Change only one thing.
-4. Slice the repair on the Q2 profile.
+4. Slice the repair on the CORE One profile.
 
 ## Common classroom problems
-- Print peeled at the corner: dirty plate, no brim, tiny footprint
+- Print peeled at the corner: dirty sheet, no brim, tiny footprint
 - Spaghetti: knocked over or first layer failed
 - Weak clip: 1 mm wall
 - Hole too tight: no clearance
@@ -18,7 +18,7 @@
 
 ## Teacher prep
 - [ ] Scrap box of failed prints
-- [ ] Clean plate demo if first-layer issues are common
+- [ ] Clean sheet demo if first-layer issues are common
 - [ ] Lesson 13 student file is in the student repo
 
 ## Agenda
@@ -28,6 +28,8 @@ Open Lesson 13.
 
 ### 0:05–0:18 — Failure table
 Students walk the scrap box and write cause + fix.
+
+If someone asks about a calibration menu like Orca’s, say PrusaSlicer does not have one. The CORE One does load-cell first-layer calibration on its own. For temperature, flow, or retraction checks, use a small test model from Printables and change one setting in Filament Settings or Print Settings. Do not invent extra menus.
 
 ### 0:18–0:42 — Repair
 One change only. Same rule as Lesson 5.

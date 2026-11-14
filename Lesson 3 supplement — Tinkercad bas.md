@@ -7,7 +7,7 @@
 A short Tinkercad map they can reopen later. Lesson 3 stays the name-tag build. This file is the reference.
 
 ## Quick overview to say once
-Tinkercad is browser CAD. Drag primitives. Type millimeters. Hole is not plastic until you Group. Ungrouped text falls off in Orca.
+Tinkercad is browser CAD. Drag primitives. Type millimeters. Hole is not plastic until you Group. Ungrouped text falls off in PrusaSlicer.
 
 Point at: workplane, shape panel, solid vs hole, align, group, export STL.
 

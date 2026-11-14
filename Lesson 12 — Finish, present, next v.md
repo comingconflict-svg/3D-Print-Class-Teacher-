@@ -6,7 +6,7 @@
 ## Learning targets
 1. Open Lesson 12 from the student repo.
 2. Freeze scope. No new features after minute 10.
-3. Export and slice on the Q2 profile.
+3. Export and slice on the CORE One profile.
 4. Give a 45-second stand-up: what it is, who it is for, one problem, one next change.
 5. Turn in the file with the class name pattern.
 
@@ -25,7 +25,7 @@ If it is 80% useful, print that. A finished simple hook beats an unfinished gian
 Open Lesson 12. Say the freeze rule twice.
 
 ### 0:05–0:28 — Finish and slice
-Group, flat face, Preview, time check. Cut down 5-hour jobs now.
+Group, flat face, Preview, time check. Cut down 5-hour jobs now. Printer should stay on the Prusa CORE One, HF0.4 mm nozzle profile, with the class filament preset.
 
 ### 0:28–0:42 — 45-second stand-ups
 What is it? Who is it for? What almost failed? What would v2 change?
@@ -34,7 +34,7 @@ What is it? Who is it for? What almost failed? What would v2 change?
 YYYY-MM-DD_Firstname_MiniProject_v1.stl plus the Lesson 12 sheet.
 
 ## Success check
-A sliced file on the Q2 profile and a spoken next-change sentence.
+A sliced file on the CORE One profile and a spoken next-change sentence.
 
 ## Optional video (voluntary at home)
 Next ShakeN'Make video (video 10): How to Use the Workplane Tool in Tinkercad  

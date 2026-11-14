@@ -7,7 +7,7 @@
 1. Open Lesson 9 from the student repo.
 2. Find the thin corner or short foot that will fail.
 3. Add material where the load goes: thicker wall, fillet, wider base.
-4. Use 3 walls on load-bearing parts. Infill 15–30%.
+4. Use 3 perimeters on load-bearing parts. Infill 15–30%.
 5. Do not use 100% infill as the first idea.
 
 ## Design challenge — pick one
@@ -39,8 +39,8 @@ Open Lesson 9.
 Pass around weak and strong examples. Students point to the failure spot first.
 
 ### 0:15–0:22 — What they may change
-Allowed: 3 walls, 30% infill, fillet, thicker neck, wider foot.  
-Not allowed: mystery profiles or tiny layers today.
+Allowed: 3 perimeters (walls), 30% infill, fillet, thicker neck, wider foot.  
+Not allowed: mystery profiles or tiny layers today. Keep the class filament profile on the CORE One.
 
 ### 0:22–0:42 — Build or repair
 Checkpoint: student can point to the load path on their own model.

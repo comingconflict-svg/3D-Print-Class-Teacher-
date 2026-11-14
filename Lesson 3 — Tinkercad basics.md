@@ -1,7 +1,7 @@
 # Lesson 3 — Tinkercad basics
 
 **Time:** 45 minutes main lesson  
-**Goal:** Students can build a simple solid from primitives, cut a hole, add text, and export an STL that Orca will accept.
+**Goal:** Students can build a simple solid from primitives, cut a hole, add text, and export an STL that PrusaSlicer will accept.
 
 ## Learning targets
 1. Open this lesson’s files from the student GitHub repo.
@@ -46,7 +46,7 @@ File name: YYYY-MM-DD_Firstname_Nametag_v1.stl
 ## Common failures
 | Problem | Fix |
 |---|---|
-| Letters fall off in Orca | Select all, then Group |
+| Letters fall off in PrusaSlicer | Select all, then Group |
 | Hole is only a dent | Cylinder taller than the tag, Hole, Group |
 | Paper-thin tag | Height 4 mm |
 | Giant tag | Cap at 70 mm |

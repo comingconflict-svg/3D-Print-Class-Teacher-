@@ -3,10 +3,10 @@
 Use this as a starting list. Change quantities to fit your class size.
 
 ## Printer
-- Brand / model: to be updated at later date
-- Enclosed printer recommended
-- 0.4 mm nozzle
-- Spare PEI or textured build plate
+- Brand / model: Prusa CORE One
+- Enclosed CoreXY printer with a 250 × 220 × 270 mm build volume
+- Stock 0.4 mm high-flow nozzle (HF0.4 in PrusaSlicer)
+- Spare removable PEI spring-steel sheets
 - Spare 0.4 mm nozzles
 
 ## Filament
@@ -18,10 +18,11 @@ Use this as a starting list. Change quantities to fit your class size.
 
 ## Computers and software
 - Student computers or shared laptops with a browser
-- OrcaSlicer
+- PrusaSlicer 2.9 (current stable). Add the Prusa CORE One HF0.4 profile in the Configuration Wizard.
 - Tinkercad (browser)
-- Access to MakerWorld and Printables
-- USB drives or a shared folder for student files
+- Access to Printables and MakerWorld
+- USB drives, or PrusaLink / Prusa Connect, for sending sliced files
+- A shared folder for student project files (3MF / STL)
 
 ## Hand tools
 - Flush cutters
@@ -33,8 +34,8 @@ Use this as a starting list. Change quantities to fit your class size.
 - Gloves for handling sharp support material
 
 ## Classroom extras
-- Isopropyl alcohol and paper towels for plates (if your printer manual allows it)
-- Glue stick or plate adhesive only if your plate needs it
+- Isopropyl alcohol and paper towels for PEI sheets (if your sheet type allows it)
+- Glue stick or plate adhesive only if your sheet needs it
 - Storage bins: prints, reprints, hardware
 - Labels and a print-queue sheet
 - Power strip and a stable table
@@ -43,9 +44,9 @@ Use this as a starting list. Change quantities to fit your class size.
 - First-aid kit
 - Posted safety rules
 - Hair ties
-- Nozzle and bed are hot. Keep hands out of a moving machine.
+- Nozzle and bed are hot. Keep hands out of a moving machine. Keep the door closed while the toolhead is moving.
 
 ## Optional
-- Spare Bowden tube or extruder parts if your machine uses them
-- Camera for documenting prints
+- Spare Nextruder nozzles or hotend parts
+- Camera for documenting prints (the CORE One camera is an optional add-on)
 - Small scale for leftover filament

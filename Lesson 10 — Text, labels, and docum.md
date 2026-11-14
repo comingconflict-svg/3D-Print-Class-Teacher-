@@ -27,7 +27,7 @@
 Open Lesson 10.
 
 ### 0:05–0:15 — Why text fails
-Show filled-in letters and letters that fell off in Orca. Repeat: Group. Thickness. Face choice.
+Show filled-in letters and letters that fell off in PrusaSlicer. Repeat: Group. Thickness. Face choice.
 
 ### 0:15–0:38 — Add a label
 Students add initials to a current object or a 50 x 20 x 4 mm tag if last lesson’s file is missing.

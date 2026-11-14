@@ -1,7 +1,7 @@
 # Lesson 7 — Two-part objects and clearance
 
 **Time:** 45 minutes main lesson  
-**Goal:** Students design two parts that work together, leave a real gap, and slice both for the Q2.
+**Goal:** Students design two parts that work together, leave a real gap, and slice both for the CORE One.
 
 ## Learning targets
 1. Open Lesson 7 from the student repo.

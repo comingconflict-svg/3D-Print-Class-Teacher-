@@ -8,7 +8,7 @@
 2. Choose between design it and download it.
 3. Apply print rules: flat face, thickness, overhangs, clearance.
 4. Build a phone stand, cable clip, or hook that could be used.
-5. Slice on the Qidi Q2 profile and predict problems from Preview.
+5. Slice on the Prusa CORE One profile and predict problems from Preview.
 
 ## Print rules
 1. Park it on a flat face.
@@ -37,7 +37,7 @@ Shaky students may download a stand or hook and modify it in Tinkercad. Remix st
 Open the Lesson 4 file. Read the five print rules out loud.
 
 ### 0:05–0:12 — Why models fail
-Show the bad model in Orca Preview. Students call out broken rules. Then show a clean stand.
+Show the bad model in PrusaSlicer Preview. Students call out broken rules. Then show a clean stand.
 
 ### 0:12–0:18 — Measure first
 Write phone thickness or cable diameter, desk edge if doing a clip, max size 80 mm.

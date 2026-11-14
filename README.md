@@ -13,10 +13,10 @@ Give kids a real skill and a real machine so they have something to care about m
 - Treat both as templates. Edit names, times, and projects as needed.
 
 ## Class tools used in these plans
-- Printer: QIDI Q2
-- Slicer: OrcaSlicer
+- Printer: Prusa CORE One
+- Slicer: PrusaSlicer (current stable 2.9)
 - CAD: Tinkercad
-- Models: MakerWorld and Printables
+- Models: Printables and MakerWorld
 - Filament: PLA or PETG unless you choose otherwise
 
 ## Using this as an outline

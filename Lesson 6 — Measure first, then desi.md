@@ -43,7 +43,7 @@ Each student picks one object and writes two measurements in mm. Wrong units are
 Click a shape and type mm values. Board math: 18.4 + 0.6 = 19.0
 
 ### 0:22–0:42 — Design
-Build the fitting part. Fast finishers import to Orca and check that hole size survived export.
+Build the fitting part. Fast finishers import to PrusaSlicer and check that hole size survived export. Do not scale the model on the Plater to "make it fit."
 
 ### 0:42–0:45 — Queue
 File name: YYYY-MM-DD_Firstname_Measured_v1.stl plus the two measurements on the sheet.

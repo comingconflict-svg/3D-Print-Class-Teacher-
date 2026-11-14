@@ -6,7 +6,7 @@
 ## Learning targets
 1. Open Lesson 16 from the student repo.
 2. Freeze scope.
-3. Slice on the Q2 profile.
+3. Slice on the CORE One profile.
 4. Turn in a named file.
 5. Speak one learning and one teaching point.
 
@@ -21,7 +21,7 @@
 No new features after minute 10.
 
 ### 0:05–0:28 — Finish and slice
-Same print rules as the rest of the course.
+Same print rules as the rest of the course. Keep the Prusa CORE One, HF0.4 mm nozzle profile and the class filament preset.
 
 ### 0:28–0:42 — Close-out stand-ups
 What I made. What I learned. What I would teach a new student.

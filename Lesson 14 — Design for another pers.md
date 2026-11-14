@@ -8,7 +8,7 @@
 2. Name a user and a need.
 3. Measure if the object has to fit something.
 4. Keep the usual print rules.
-5. Export for the Q2.
+5. Export and slice for the CORE One.
 
 ## Brief
 Make one object for another person in the room, at home, or for the classroom. Keep it kind and practical. No copies of copyrighted characters.

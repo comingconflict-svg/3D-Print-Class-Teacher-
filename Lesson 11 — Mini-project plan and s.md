@@ -21,7 +21,7 @@ Not this lesson: helmets, weapons, full-size props, multi-hour miniatures.
 ## Limits
 - Longest side 90 mm
 - Target print under 3 hours
-- Class filament profile
+- Class filament profile on the CORE One
 - Must have a flat first-layer face
 - Must name measurements on the plan sheet
 
